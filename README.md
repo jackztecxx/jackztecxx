@@ -28,8 +28,7 @@ class Rifal:
     location = "Bireuen, Aceh"
     focus    = ["IoT", "Linux", "Elektronik"]
 
-    def now(self):
-        return "Membangun sistem cerdas yang menyatukan hardware dan software"
+     "Membangun sistem cerdas yang menyatukan hardware dan software"
 ```
 
 - 🔭 Sedang fokus pada **Internet of Things**: ESP32, sensor, dan otomasi
